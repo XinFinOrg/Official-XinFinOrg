@@ -753,7 +753,7 @@
                     <div class="card-info">
                         <p class="fw-500">Transactions</p>
                         <div class="cardHead fw-600 lh-1">
-                            <span class="counter-api counter" id="transactionCount">1,290.25 </span>
+                            <span class="counter-api counter" id="transactionCount">1,2910.78 </span>
                             <span id="transactionText">M</span>
                         </div>
                         <div class="statsIcon">
@@ -767,7 +767,7 @@
                     <div class="card-info">
                         <p class="fw-500">Contracts</p>
                         <div class="cardHead fw-600 lh-1">
-                            <span class="counter-api counter" id="contractNumber">828,159</span>
+                            <span class="counter-api counter" id="contractNumber">828,626</span>
                             <span id="contractNumberText"></span>
                         </div>
                         <div class="statsIcon">
